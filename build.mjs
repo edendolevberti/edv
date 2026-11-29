@@ -129,8 +129,8 @@ function head({ title, description, canonical, jsonld = [], preload = '', noinde
 <meta name="description" content="${esc(description)}">
 ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${esc(canonical)}">`}
 <meta name="theme-color" content="#121016">
-<meta property="og:type" content="website"><meta property="og:locale" content="he_IL"><meta property="og:site_name" content="${esc(B.name)} | ${esc(B.nameEn)}"><meta property="og:url" content="${esc(canonical)}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:image" content="${OG_URL}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:locale" content="he_IL"><meta property="og:site_name" content="${esc(B.name)} | ${esc(B.nameEn)}"><meta property="og:url" content="${esc(canonical)}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:image" content="${OG_URL}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="${esc(B.name)} — ${esc(B.role)}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${OG_URL}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="${FONTS}">
@@ -588,7 +588,17 @@ async function brandAssets() {
   await write('favicon.svg', tile(64, 16));
   await sharp(Buffer.from(tile(48, 16))).png().toFile(path.join(OUT, 'favicon-48.png'));
   await sharp(Buffer.from(tile(180, 18).replace('rx="22"', 'rx="0"'))).png().toFile(path.join(OUT, 'apple-touch-icon.png'));
-  // social share image: logo tile + featured project screenshot on the brand cream background
+  // social share image: media/site/og.jpg (made by `node tools/og.mjs`), served under a content-hashed
+  // name so WhatsApp/Facebook fetch the new image whenever it changes
+  const ogSrc = SITE.seo.ogImage && fss.existsSync(path.join(MEDIA, SITE.seo.ogImage)) ? path.join(MEDIA, SITE.seo.ogImage) : null;
+  if (ogSrc) {
+    const buf = await fs.readFile(ogSrc);
+    const name = `og-${crypto.createHash('md5').update(buf).digest('hex').slice(0, 8)}.jpg`;
+    await write(name, buf);
+    OG_URL = `${ORIGIN}/${name}`;
+    return;
+  }
+  // fallback: logo tile + featured project screenshot
   const projects = ALL_PROJECTS.filter((p) => !p.hidden);
   const p = projects.find((x) => x.featured) || projects[0];
   const shot = await sharp(mediaFile(p.desktop)).extract({ left: 0, top: 0, width: 1440, height: 900 }).resize(640, 400).png().toBuffer();
