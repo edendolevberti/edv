@@ -106,7 +106,7 @@ function validate() {
   }
   for (const [i, t] of ALL_TESTIMONIALS.entries()) {
     if (!t.name || !t.quote) throw new Error(`data/testimonials.json → #${i + 1}: needs "name" and "quote"`);
-    if (t.placeholder && !t.hidden) warnings.push(`Testimonial "${t.name}" still has placeholder text (data/testimonials.json)`);
+    if (t.placeholder && !t.hidden) warnings.push(`Testimonial "${t.name}" is a placeholder — not shown on the site until you add the real quote (data/testimonials.json)`);
   }
   for (const [i, f] of FAQ.entries()) if (!f.q || !f.a) throw new Error(`data/faq.json → #${i + 1}: needs "q" and "a"`);
   for (const s of SITE.services) if (!icon(s.icon).includes('<path') && !icon(s.icon).includes('<rect')) throw new Error(`data/site.json → service "${s.title}": unknown icon "${s.icon}"`);
@@ -221,7 +221,9 @@ async function mockup(p, { eager = false, sizes = '(min-width: 1100px) 560px, 92
 // ---------- Home page ----------
 async function pageHome() {
   const projects = ALL_PROJECTS.filter((p) => !p.hidden);
-  const testimonials = ALL_TESTIMONIALS.filter((t) => !t.hidden);
+  // placeholder testimonials are never published; the "what I did" section stands in until real ones arrive
+  const testimonials = ALL_TESTIMONIALS.filter((t) => !t.hidden && !t.placeholder);
+  const highlights = projects.filter((p) => CASES[p.slug]?.highlight);
   const H = SITE.hero;
   const heroP = projects.find((p) => p.featured) || projects[0];
   const heroP2 = projects.filter((p) => p !== heroP && p.mobile)[0];
@@ -346,6 +348,22 @@ ${header()}
       </div>
     </div>
   </section>
+
+  ${highlights.length ? `<section class="section section-tint" id="results" aria-labelledby="results-title">
+    <div class="container">
+      ${sectionHead('מה עשיתי לכל לקוח', '<span id="results-title">התוצאה המרכזית מכל פרויקט</span>', 'בלי סיסמאות — מה בניתי בפועל לכל עסק, ומה זה נתן לו.')}
+      <ul class="r-grid">${highlights.map((p) => {
+        const h = CASES[p.slug].highlight;
+        return `<li class="r-card reveal">
+        <div class="r-top"><h3>${esc(p.name)}</h3><span>${esc(p.subtitle || '')}</span></div>
+        <p class="r-label">מה עשיתי</p>
+        <ul class="r-did">${(h.did || []).map((x) => `<li>${icon('check', { size: 16 })}${esc(x)}</li>`).join('')}</ul>
+        <div class="r-result"><span class="r-star" aria-hidden="true">${icon('star', { size: 22 })}</span><div><p class="r-label">התוצאה המרכזית</p><p>${esc(h.result)}</p></div></div>
+        <a class="r-link" href="/work/${p.slug}/">לסיפור המלא ${icon('arrowLeft', { size: 16 })}</a>
+      </li>`;
+      }).join('')}</ul>
+    </div>
+  </section>` : ''}
 
   ${testimonials.length ? `<section class="section section-tint" id="testimonials" aria-labelledby="t-title">
     <div class="container">

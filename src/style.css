@@ -280,6 +280,32 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .t-who span { font-size: .92rem; color: var(--muted); }
 @media (max-width: 900px) { .t-grid { grid-template-columns: 1fr; } }
 
+/* What I did for each client */
+.r-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; }
+.r-grid > li { flex: 0 1 calc((100% - 36px) / 3); }
+.r-card { display: flex; flex-direction: column; gap: 12px; border: 1px solid var(--line); border-radius: var(--r); padding: 26px 24px; background: var(--surface); transition: border-color .3s, box-shadow .3s, transform .3s var(--ease); }
+.r-card:hover { transform: translateY(-4px); border-color: rgb(255 216 77 / .55); box-shadow: 0 0 22px rgb(255 216 77 / .18); }
+.r-top { display: grid; gap: 2px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.r-top h3 { font-size: 1.45rem; }
+.r-top span { color: var(--muted); font-size: .95rem; }
+.r-label { font-size: .8rem; font-weight: 700; letter-spacing: .06em; color: var(--muted); }
+.r-did { display: grid; gap: 6px; }
+.r-did li { display: flex; gap: 8px; align-items: flex-start; font-weight: 600; font-size: .97rem; }
+.r-did .ic { color: var(--neon); margin-top: 4px; }
+.r-result { display: flex; gap: 14px; align-items: flex-start; margin-top: 4px; padding: 16px; border-radius: var(--r-sm); background: rgb(255 216 77 / .06); border: 1px solid rgb(255 216 77 / .3); flex: 1; }
+.r-result .r-label { color: #FFD84D; margin-bottom: 4px; }
+.r-result p:not(.r-label) { color: #E9EDE5; }
+.r-star { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; color: #FFD84D; background: rgb(255 216 77 / .1); border: 1px solid rgb(255 216 77 / .55); box-shadow: 0 0 16px rgb(255 216 77 / .45), inset 0 0 12px rgb(255 216 77 / .2); }
+.r-star .ic { fill: #FFD84D; filter: drop-shadow(0 0 4px #FFD84D) drop-shadow(0 0 10px rgb(255 216 77 / .8)); animation: twinkle 3.2s ease-in-out infinite; }
+.r-card:nth-child(2) .r-star .ic { animation-delay: -1s; }
+.r-card:nth-child(3) .r-star .ic { animation-delay: -2s; }
+@keyframes twinkle { 50% { filter: drop-shadow(0 0 2px #FFD84D) drop-shadow(0 0 5px rgb(255 216 77 / .5)); transform: scale(.92); } }
+.r-link { display: inline-flex; align-items: center; gap: 6px; font-weight: 800; color: var(--neon); align-self: flex-start; min-height: 44px; }
+.r-link:hover .ic { transform: translateX(-4px); }
+.r-link .ic { transition: transform .25s var(--ease); }
+@media (max-width: 980px) { .r-grid > li { flex-basis: calc((100% - 18px) / 2); } }
+@media (max-width: 640px) { .r-grid > li { flex-basis: 100%; } }
+
 /* FAQ */
 .faq-grid { display: grid; grid-template-columns: minmax(260px, 380px) 1fr; gap: clamp(28px, 5vw, 72px); align-items: start; }
 .faq-side { position: sticky; top: calc(var(--header-h) + 24px); display: grid; gap: 14px; justify-items: start; }
