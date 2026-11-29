@@ -134,14 +134,14 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .sticker { position: absolute; display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px; font-weight: 700; font-size: .92rem; white-space: nowrap; background: rgb(17 20 24 / .85); border: 1px solid rgb(196 255 61 / .5); color: var(--text); backdrop-filter: blur(8px); box-shadow: var(--glow-sm); }
 .sticker .ic { color: var(--neon); }
 .st-1 { top: 0; inset-inline-start: 16%; animation: float 6s ease-in-out infinite; }
-.st-2 { top: 46%; inset-inline-end: -18px; animation: float 7s ease-in-out -2s infinite; }
+.st-2 { top: 63%; inset-inline-start: -22px; animation: float 7s ease-in-out -2s infinite; }
 .st-3 { bottom: 16px; inset-inline-start: 24%; background: var(--neon); color: var(--neon-ink); border-color: var(--neon); box-shadow: var(--glow); animation: float 6.5s ease-in-out -4s infinite; }
 .st-3 .ic { color: var(--neon-ink); }
 @keyframes float { 50% { translate: 0 -9px; } }
 @media (max-width: 900px) {
   .hero-grid { grid-template-columns: 1fr; }
   .hero-visual { padding: 24px 0 56px 24px; max-width: 560px; }
-  .st-2 { inset-inline-end: 0; }
+  .st-2 { inset-inline-start: -6px; }
 }
 
 /* ---------- Marquee (neon strip like BarBike) ---------- */

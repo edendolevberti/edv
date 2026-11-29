@@ -225,8 +225,11 @@ async function pageHome() {
   const testimonials = ALL_TESTIMONIALS.filter((t) => !t.hidden && !t.placeholder);
   const highlights = projects.filter((p) => CASES[p.slug]?.highlight);
   const H = SITE.hero;
-  const heroP = projects.find((p) => p.featured) || projects[0];
-  const heroP2 = projects.filter((p) => p !== heroP && p.mobile)[0];
+  // hero mock-ups: data/site.json → hero.desktopProject / hero.mobileProject (project slugs); falls back to featured projects
+  const bySlug = (s) => s && projects.find((p) => p.slug === s);
+  for (const k of ['desktopProject', 'mobileProject']) if (H[k] && !bySlug(H[k])) throw new Error(`data/site.json → hero.${k}: no visible project with slug "${H[k]}"`);
+  const heroP = bySlug(H.desktopProject) || projects.find((p) => p.featured) || projects[0];
+  const heroP2 = bySlug(H.mobileProject) || projects.filter((p) => p !== heroP && p.mobile)[0];
   const heroDesk = await img(heroP.desktop, [480, 800, 1200], { crop: 16 / 10 });
   const heroPhone = heroP2 ? await img(heroP2.mobile, [180, 300], { crop: 390 / 760 }) : null;
   const portrait = await img(SITE.media.portrait, [358]);

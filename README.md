@@ -46,3 +46,6 @@ node tools/serve.mjs      # תצוגה מקדימה ב-http://localhost:4321
 
 ## תמונת השיתוף (וואטסאפ / פייסבוק)
 התמונה שמופיעה כששולחים קישור לאתר: `media/site/og.jpg`. נוצרת עם `node tools/og.mjs` (לוגו ED זוהר על רקע כהה, שם ותיאור מתוך `data/site.json`). אחרי שינוי מריצים שוב, ואז build ו-push.
+
+## תמונות ההירו
+ב-`data/site.json` → `hero`: `desktopProject` (המסך הגדול) ו-`mobileProject` (הטלפון). שני השדות מקבלים slug של פרויקט מ-`projects.json`.
