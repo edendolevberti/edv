@@ -20,7 +20,7 @@ Built with the **ui-ux-pro-max** skill data (product rows *Marketing Agency* / *
 | `--glow` | 3-layer neon shadow | Primary buttons, photo frame, FAB |
 
 ## Typography
-Rubik 600/700/800 for headings and Heebo 400–700 for body, the same pairing as BarBike. Base size 16px, line height 1.65, fluid headings with `clamp()`.
+Rubik 600/700/800 for headings and **Google Sans** 400–700 (with Hebrew) for body and UI. The owner asked for this in place of Heebo. Base size 16px, line height 1.65, fluid headings with `clamp()`.
 
 ## Rules applied (skill priority order)
 1. Accessibility: AA contrast, focus rings, skip link, labelled icon buttons, accessibility menu and statement (ת"י 5568).

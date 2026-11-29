@@ -1,5 +1,5 @@
 // Renders the social share image (WhatsApp / Facebook / LinkedIn preview) → media/site/og.jpg (1200×630).
-// Neon-glow ED logo on the site's dark background, with the brand fonts (Rubik + Heebo).
+// Neon-glow ED logo on the site's dark background, with the brand fonts (Rubik + Google Sans).
 // Usage: node tools/og.mjs   (needs Chrome or Edge; re-run after changing the name/tagline below)
 import fs from 'node:fs';
 import path from 'node:path';
@@ -17,11 +17,11 @@ const LOGO = '<path d="M378 566h584l-92 160H378z"/><path d="M471 886h306l-92 160
 const tagline = ['בניית אתרים', 'חנויות דיגיטליות', 'גוגל לעסק שלי'];
 
 const html = `<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@500;700&family=Rubik:wght@700;800&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@500;700&family=Rubik:wght@700;800&display=block" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0}
 html,body{width:1200px;height:630px;overflow:hidden;background:#07080A}
-body{position:relative;font-family:Heebo,sans-serif;color:#F3F6EF;display:grid;grid-template-columns:560px 1fr;align-items:center}
+body{position:relative;font-family:'Google Sans',sans-serif;color:#F3F6EF;display:grid;grid-template-columns:560px 1fr;align-items:center}
 .grid{position:absolute;inset:0;background-image:linear-gradient(rgb(196 255 61/.09) 1px,transparent 1px),linear-gradient(90deg,rgb(196 255 61/.09) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(ellipse 75% 85% at 72% 50%,#000 25%,transparent 78%)}
 .blob{position:absolute;width:820px;height:820px;left:-60px;top:-95px;background:radial-gradient(circle,rgb(196 255 61/.30),rgb(196 255 61/.08) 40%,transparent 66%)}
 .frame{position:absolute;inset:22px;border:1.5px solid rgb(196 255 61/.35);border-radius:30px;box-shadow:inset 0 0 40px rgb(196 255 61/.08),0 0 30px rgb(196 255 61/.12)}
@@ -29,12 +29,12 @@ body{position:relative;font-family:Heebo,sans-serif;color:#F3F6EF;display:grid;g
 .logo svg{width:100%;height:auto;display:block;color:#C4FF3D;overflow:visible;filter:drop-shadow(0 0 6px #C4FF3D) drop-shadow(0 0 22px rgb(196 255 61/.85)) drop-shadow(0 0 60px rgb(196 255 61/.55)) drop-shadow(0 0 120px rgb(196 255 61/.35))}
 .logo svg path{fill:#E6FF9E}
 .copy{grid-column:1;grid-row:1;position:relative;padding-inline-start:84px;display:grid;gap:22px;justify-items:start}
-.eyebrow{direction:ltr;font:700 17px Heebo;letter-spacing:.14em;text-transform:uppercase;color:#C4FF3D;text-shadow:0 0 14px rgb(196 255 61/.7)}
+.eyebrow{direction:ltr;font:700 17px 'Google Sans';letter-spacing:.14em;text-transform:uppercase;color:#C4FF3D;text-shadow:0 0 14px rgb(196 255 61/.7)}
 h1{font:800 96px/1 Rubik,sans-serif;letter-spacing:-.02em;text-shadow:0 0 30px rgb(255 255 255/.12)}
 .role{font:700 30px Rubik,sans-serif;color:#C4FF3D;text-shadow:0 0 18px rgb(196 255 61/.6),0 0 42px rgb(196 255 61/.3)}
 ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px;max-width:470px}
-li{font:500 20px Heebo;padding:8px 18px;border-radius:999px;border:1.5px solid #343A44;background:#111418;color:#D7DCD3}
-.url{direction:ltr;font:700 21px Heebo;color:#0A1000;background:#C4FF3D;padding:10px 24px;border-radius:999px;box-shadow:0 0 0 1px rgb(196 255 61/.6),0 0 26px rgb(196 255 61/.55),0 0 70px rgb(196 255 61/.25)}
+li{font:500 20px 'Google Sans';padding:8px 18px;border-radius:999px;border:1.5px solid #343A44;background:#111418;color:#D7DCD3}
+.url{direction:ltr;font:700 21px 'Google Sans';color:#0A1000;background:#C4FF3D;padding:10px 24px;border-radius:999px;box-shadow:0 0 0 1px rgb(196 255 61/.6),0 0 26px rgb(196 255 61/.55),0 0 70px rgb(196 255 61/.25)}
 </style></head><body>
 <div class="grid"></div><div class="blob"></div><div class="frame"></div>
 <div class="logo"><svg viewBox="378 566 1176 799" aria-hidden="true">${LOGO}</svg></div>

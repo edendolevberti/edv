@@ -21,8 +21,8 @@
   --r-sm: 14px;
   --ease: cubic-bezier(.2, .8, .2, 1);
   --fs-scale: 1;
-  --font: 'Heebo', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
-  --head: 'Rubik', 'Heebo', system-ui, sans-serif;
+  --font: 'Google Sans', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+  --head: 'Rubik', 'Google Sans', system-ui, sans-serif;
   --header-h: 74px;
   color-scheme: dark;
 }

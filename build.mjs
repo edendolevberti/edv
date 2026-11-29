@@ -113,7 +113,7 @@ function validate() {
 }
 
 // ---------- Page parts ----------
-const FONTS = 'https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&family=Rubik:wght@500;600;700;800&display=swap';
+const FONTS = 'https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&family=Rubik:wght@500;600;700;800&display=swap';
 let CSS_URL, JS_URL, OG_URL;
 const NAV = [['#services', 'שירותים'], ['#work', 'עבודות'], ['#process', 'איך זה עובד'], ['#about', 'עליי'], ['#faq', 'שאלות נפוצות'], ['#contact', 'צור קשר']];
 const SOCIAL = [['instagram', 'Instagram'], ['facebook', 'Facebook'], ['tiktok', 'TikTok'], ['google', 'Google']].filter(([k]) => B.social[k]);
