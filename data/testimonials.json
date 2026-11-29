@@ -1,0 +1,29 @@
+{
+  "_note": "placeholder: true = טקסט זמני. החליפו את quote בהמלצה האמיתית ושנו ל-false (או מחקו את השורה). hidden: true מסתיר המלצה מהאתר.",
+  "testimonials": [
+    {
+      "name": "Pulse",
+      "role": "הנדסה וקיימות",
+      "project": "pulse",
+      "quote": "כאן תופיע ההמלצה של Pulse — משפט או שניים על התהליך והתוצאה.",
+      "stars": 5,
+      "placeholder": true
+    },
+    {
+      "name": "DTS Law",
+      "role": "משרד עורכי דין",
+      "project": "dts-law",
+      "quote": "כאן תופיע ההמלצה של DTS Law — משפט או שניים על התהליך והתוצאה.",
+      "stars": 5,
+      "placeholder": true
+    },
+    {
+      "name": "BarBike",
+      "role": "חנות אופניים וקורקינטים",
+      "project": "barbike",
+      "quote": "כאן תופיע ההמלצה של BarBike — משפט או שניים על התהליך והתוצאה.",
+      "stars": 5,
+      "placeholder": true
+    }
+  ]
+}

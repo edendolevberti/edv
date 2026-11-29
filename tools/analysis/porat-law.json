@@ -1,0 +1,176 @@
+{
+  "title": "פורת רחימי – משרד עורכי דין",
+  "description": "",
+  "lang": "he-IL",
+  "dir": "rtl",
+  "generator": "",
+  "fonts": [
+    "Assistant",
+    "Arial",
+    "Roboto",
+    "Noto Sans Hebrew",
+    "Heebo"
+  ],
+  "headingFont": "Assistant, sans-serif",
+  "h1": "ברוכים הבאים לפורת, רחימי - משרד עורכי דין",
+  "h1Weight": "600",
+  "h1Size": "36px",
+  "backgrounds": [
+    "#061544",
+    "#ffffff",
+    "#eef3f8",
+    "#f6f6f6",
+    "#052c49",
+    "#a38744",
+    "#577285",
+    "#aab4c0"
+  ],
+  "textColors": [
+    "#ffffff",
+    "#636363",
+    "#7a7a7a",
+    "#061544",
+    "#105675",
+    "#a38744"
+  ],
+  "buttons": [
+    {
+      "text": "בִּיטּוּל אָנִימַצְיוֹת",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "הַסְתָּרַת תְּמוּנוֹת",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "מַדְרִיךְ קְרִיאָה",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "מסכת קריאה",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "הדגשת פוקוס",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "מבנה העמוד",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "קוֹרֵא מָסַךְ Vee",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "מצב קריאה",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "השתקת צלילים",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "סַמָּן גָּדוֹל כֵּהֶה",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "סַמָּן גָּדוֹל בָּהִיר",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "נִיגּוּדִיּוּת גְּבוֹהָה.",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    }
+  ],
+  "headings": [
+    "תחומי התמחות",
+    "על המשרד",
+    "הצוות שלנו",
+    "עו\"ד יוסי פורת",
+    "עו\"ד אבירם רחימי",
+    "פורת, רחימי - משרד עורכי דין",
+    "רחוב תובל 40, מגדל ספיר, קומה 19, רמת גן",
+    "03-9444914",
+    "Office@porat-law.co.il​",
+    "נא מלאו את הפרטים ונחזור אליכם"
+  ],
+  "nav": [
+    "בית",
+    "תחומי התמחות",
+    "על המשרד",
+    "הצוות שלנו",
+    "עו\"ד יוסי פורת",
+    "עו\"ד אבירם רחימי",
+    "גישורים",
+    "גישורים אזרחיים",
+    "גישורי משפחה",
+    "צור קשר",
+    "מידע מקצועי",
+    "בית",
+    "תחומי התמחות",
+    "על המשרד",
+    "הצוות שלנו",
+    "עו\"ד יוסי פורת",
+    "עו\"ד אבירם רחימי",
+    "גישורים",
+    "גישורים אזרחיים",
+    "גישורי משפחה",
+    "צור קשר",
+    "מידע מקצועי"
+  ],
+  "features": {
+    "whatsapp": true,
+    "tel": true,
+    "mailto": true,
+    "forms": 1,
+    "inputs": 5,
+    "accessibility": true,
+    "english": true,
+    "video": 1,
+    "map": false,
+    "schema": [],
+    "cookie": false,
+    "images": 6,
+    "sections": 14,
+    "wordpress": true,
+    "elementor": true,
+    "woocommerce": false
+  },
+  "pageHeight": 3879,
+  "links": [
+    "https://porat-law.co.il/%D7%94%D7%A6%D7%94%D7%A8%D7%AA-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA/",
+    "https://porat-law.co.il/",
+    "https://porat-law.co.il/%d7%a2%d7%95%d7%93-%d7%99%d7%95%d7%a1%d7%99-%d7%a4%d7%95%d7%a8%d7%aa/",
+    "https://porat-law.co.il/%d7%a2%d7%95%d7%93-%d7%90%d7%91%d7%99%d7%a8%d7%9d-%d7%a8%d7%97%d7%99%d7%9e%d7%99/",
+    "https://porat-law.co.il/%d7%92%d7%99%d7%a9%d7%95%d7%a8%d7%99%d7%9d-%d7%90%d7%96%d7%a8%d7%97%d7%99%d7%99%d7%9d/",
+    "https://porat-law.co.il/%d7%92%d7%99%d7%a9%d7%95%d7%a8%d7%99-%d7%9e%d7%a9%d7%a4%d7%97%d7%94/",
+    "https://porat-law.co.il/category/%d7%9e%d7%99%d7%93%d7%a2-%d7%9e%d7%a7%d7%a6%d7%95%d7%a2%d7%99/",
+    "https://porat-law.co.il/en"
+  ],
+  "loadMs": 1699
+}

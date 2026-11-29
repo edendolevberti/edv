@@ -1,0 +1,199 @@
+{
+  "title": "דניאל תמיר סער - עורך דין תעבורה 🚦",
+  "description": "למשרד עורך דין תעבורה דניאל-תמיר סער ניסיון רב במגוון נושאי תחבורה, עבירות תנועה ותאונות דרכים. ייצוג משפטי טוב יכול לעשות את ההבדל.",
+  "lang": "he-IL",
+  "dir": "rtl",
+  "generator": "Elementor 3.15.3; settings: css_print_method-external, google_font-enabled, font_display-auto",
+  "fonts": [
+    "Noto Sans Hebrew",
+    "Noto Sans",
+    "Open Sans Hebrew",
+    "eicons",
+    "Roboto"
+  ],
+  "headingFont": "\"Noto Sans Hebrew\", sans-serif",
+  "h1": "משרד עורכי דין לתעבורה",
+  "h1Weight": "700",
+  "h1Size": "52px",
+  "backgrounds": [
+    "#ffffff",
+    "#1f2839",
+    "#f8f5f1",
+    "#000000",
+    "#1c2134",
+    "#e6ddd4",
+    "#b69d74",
+    "#87ceeb"
+  ],
+  "textColors": [
+    "#5b6069",
+    "#ffffff",
+    "#111111",
+    "#1f2839",
+    "#000000",
+    "#e9eaeb"
+  ],
+  "buttons": [
+    {
+      "text": "050-530-8030",
+      "bg": "#b69d74",
+      "color": "#ffffff",
+      "radius": "12px"
+    },
+    {
+      "text": "למעבר מהיר לווטסאפ",
+      "bg": "#343a4a",
+      "color": "#ffffff",
+      "radius": "50px"
+    },
+    {
+      "text": "ימי פעילות א’-ה’: 08:00-18:00 ובימי ו’ ו",
+      "bg": "#343a4a",
+      "color": "#ffffff",
+      "radius": "50px"
+    },
+    {
+      "text": "לייעוץ ראשוני בחינם",
+      "bg": "#b69d74",
+      "color": "#ffffff",
+      "radius": "12px"
+    },
+    {
+      "text": "Googleכתבו לנו ביקורת ב",
+      "bg": "#ff3838",
+      "color": "#ffffff",
+      "radius": "4px"
+    },
+    {
+      "text": "Free Google Reviews Widget",
+      "bg": "#eeeeee",
+      "color": "#111111",
+      "radius": "40px"
+    },
+    {
+      "text": "אני צריך את עזרתך",
+      "bg": "#b69d74",
+      "color": "#ffffff",
+      "radius": "12px"
+    },
+    {
+      "text": "טען עוד מאמרים...",
+      "bg": "#b69d74",
+      "color": "#f8f5f1",
+      "radius": "10px"
+    },
+    {
+      "text": "ניווט מקלדתShift+A",
+      "bg": "#ffffff",
+      "color": "#cc3366",
+      "radius": "8px"
+    },
+    {
+      "text": "ביטול הבהוביםShift+B",
+      "bg": "#ffffff",
+      "color": "#cc3366",
+      "radius": "8px"
+    },
+    {
+      "text": "מונוכרוםShift+C",
+      "bg": "#ffffff",
+      "color": "#cc3366",
+      "radius": "8px"
+    },
+    {
+      "text": "ספיהShift+D",
+      "bg": "#ffffff",
+      "color": "#cc3366",
+      "radius": "8px"
+    }
+  ],
+  "headings": [
+    "דניאל-תמיר סער",
+    "דירוג לקוחות",
+    "דירוג לקוחות",
+    "ביקורות גוגל",
+    "תחומי ההתמחויות שלנו",
+    "מהירות מופרזת",
+    "תאונות דרכים",
+    "נהיגה בפסילה",
+    "שלילת רישיון",
+    "שימוש בטלפון נייד",
+    "נהיגה בשכרות",
+    "השאירו פרטים לקבלת שיחה חוזרת:",
+    "מאמרים בדיני תעבורה",
+    "2023-09-28",
+    "נהיגה בשכרות חלק ג'",
+    "2023-09-28",
+    "נהיגה בשכרות חלק ב'",
+    "2023-09-26",
+    "נהיגה בשכרות חלק א'",
+    "לקוחות ממליצים עלינו",
+    "קובי לוי",
+    "יבנה",
+    "מרוואן סורחי",
+    "ירושלים",
+    "עמיצור נחשוני",
+    "גיזאת פיטנה",
+    "פתח תקווה",
+    "קובי לוי",
+    "יבנה",
+    "מרוואן סורחי",
+    "ירושלים",
+    "עמיצור נחשוני",
+    "גיזאת פיטנה",
+    "פתח תקווה",
+    "קובי לוי",
+    "יבנה",
+    "מרוואן סורחי",
+    "ירושלים",
+    "שאלות נפוצות",
+    "טלפון"
+  ],
+  "nav": [
+    "דף הבית",
+    "תחומי התמחות",
+    "כל המאמרים",
+    "אודות",
+    "ביקורות",
+    "שאלות נפוצות",
+    "דף הבית",
+    "תחומי התמחות",
+    "כל המאמרים",
+    "אודות",
+    "ביקורות",
+    "שאלות נפוצות"
+  ],
+  "features": {
+    "whatsapp": true,
+    "tel": true,
+    "mailto": false,
+    "forms": 2,
+    "inputs": 3,
+    "accessibility": true,
+    "english": true,
+    "video": 0,
+    "map": true,
+    "schema": [
+      "WebPage,ImageObject,BreadcrumbList,WebSite,Organization",
+      "Product"
+    ],
+    "cookie": false,
+    "images": 56,
+    "sections": 38,
+    "wordpress": true,
+    "elementor": true,
+    "woocommerce": false
+  },
+  "pageHeight": 7117,
+  "links": [
+    "https://dts-law.co.il/",
+    "https://dts-law.co.il/articles/",
+    "https://dts-law.co.il/%d7%90%d7%95%d7%93%d7%95%d7%aa/",
+    "https://dts-law.co.il/%d7%91%d7%99%d7%a7%d7%95%d7%a8%d7%95%d7%aa-%d7%92%d7%95%d7%92%d7%9c/",
+    "https://dts-law.co.il/%d7%a0%d7%94%d7%99%d7%92%d7%94-%d7%91%d7%a9%d7%9b%d7%a8%d7%95%d7%aa-%d7%97%d7%9c%d7%a7-%d7%92/",
+    "https://dts-law.co.il/%d7%a0%d7%94%d7%99%d7%92%d7%94-%d7%91%d7%a9%d7%9b%d7%a8%d7%95%d7%aa-%d7%97%d7%9c%d7%a7-%d7%91/",
+    "https://dts-law.co.il/%d7%a0%d7%94%d7%99%d7%92%d7%94-%d7%91%d7%a9%d7%9b%d7%a8%d7%95%d7%aa-%d7%97%d7%9c%d7%a7-%d7%90/",
+    "https://dts-law.co.il/%D7%94%D7%A6%D7%94%D7%A8%D7%AA-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA/"
+  ],
+  "loadMs": 1587
+}

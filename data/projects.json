@@ -1,0 +1,104 @@
+{
+  "types": [
+    {
+      "id": "website",
+      "name": "אתרי תדמית"
+    },
+    {
+      "id": "store",
+      "name": "חנויות וקטלוגים"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "barbike",
+      "name": "BarBike",
+      "subtitle": "חנות אופניים וקורקינטים",
+      "type": "store",
+      "url": "https://barbike.co.il/",
+      "desktop": "projects/barbike-desktop.png",
+      "mobile": "projects/barbike-mobile.png",
+      "description": "קטלוג מוצרים מלא, עמודי קטגוריה ומוצר מהירים, הזמנה בוואטסאפ וניהול פרופיל העסק בגוגל.",
+      "tags": [
+        "קטלוג מוצרים",
+        "הזמנה בוואטסאפ",
+        "גוגל לעסק שלי"
+      ],
+      "featured": true
+    },
+    {
+      "slug": "pulse",
+      "name": "Pulse",
+      "subtitle": "הנדסה וקיימות",
+      "type": "website",
+      "url": "https://pulse-eng.co.il/",
+      "desktop": "projects/pulse-desktop.png",
+      "mobile": "projects/pulse-mobile.png",
+      "description": "אתר תדמית לחברת הנדסה וקיימות, עם דגש על חוויית משתמש ומהירות טעינה.",
+      "tags": [
+        "אתר תדמית",
+        "מהירות טעינה"
+      ],
+      "featured": true
+    },
+    {
+      "slug": "dts-law",
+      "name": "DTS Law",
+      "subtitle": "משרד עורכי דין",
+      "type": "website",
+      "url": "https://dts-law.co.il/",
+      "desktop": "projects/dts-law-desktop.png",
+      "mobile": "projects/dts-law-mobile.png",
+      "description": "אתר ייצוגי למשרד עורכי דין, כולל אזור מאמרים וטפסי יצירת קשר חכמים.",
+      "tags": [
+        "אתר תדמית",
+        "מאמרים",
+        "טפסי לידים"
+      ]
+    },
+    {
+      "slug": "agrolima",
+      "name": "Agro-Lima",
+      "subtitle": "קרן פילנתרופית",
+      "type": "website",
+      "url": "https://agrolima.co.il/",
+      "desktop": "projects/agrolima-desktop.png",
+      "mobile": "projects/agrolima-mobile.png",
+      "description": "אתר לקרן פילנתרופית שמציג את הפעילות שלה בצורה הטובה ביותר.",
+      "tags": [
+        "אתר תדמית",
+        "תוכן"
+      ]
+    },
+    {
+      "slug": "noa-law",
+      "name": "Noa Law",
+      "subtitle": "עו״ד נועה אופנהיימר",
+      "type": "website",
+      "url": "https://noa-law.co.il/",
+      "desktop": "projects/noa-law-desktop.png",
+      "mobile": "projects/noa-law-mobile.png",
+      "description": "אתר תדמית לעו״ד נועה אופנהיימר שמציג את השירותים שלה בצורה מקצועית.",
+      "tags": [
+        "אתר תדמית",
+        "עורכי דין"
+      ],
+      "hidden": true,
+      "_note": "האתר noa-law.co.il לא עונה כרגע (הדומיין לא מוגדר). כשהוא חוזר לעבוד: מחקו את hidden והריצו node tools/screenshot.mjs noa-law"
+    },
+    {
+      "slug": "porat-law",
+      "name": "Porat Law",
+      "subtitle": "משרד עורכי דין",
+      "type": "website",
+      "url": "https://porat-law.co.il/",
+      "desktop": "projects/porat-law-desktop.png",
+      "mobile": "projects/porat-law-mobile.png",
+      "description": "אתר תדמית עם קריאה ברורה לפעולה ועיצוב מרשים שמשדר את האיכות של המשרד.",
+      "tags": [
+        "אתר תדמית",
+        "המרת גולשים"
+      ]
+    }
+  ]
+}

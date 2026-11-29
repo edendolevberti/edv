@@ -1,0 +1,177 @@
+{
+  "title": "PULSE פולס | הנדסה, אנרגיה וקיימות",
+  "description": "משרד הנדסה אחד לקונסטרוקציה, פיקוח, הנדסת כשל, מערכות סולאריות, ייעוץ תרמי (ת״י 1045), דירוג אנרגטי (ת״י 5282), דוחות סנוור, הצללות וסימולציית רוחות. מהסקיצה ועד טופס 4.",
+  "lang": "he",
+  "dir": "rtl",
+  "generator": "",
+  "fonts": [
+    "Assistant Variable"
+  ],
+  "headingFont": "\"Assistant Variable\", Assistant, system-ui, sans-serif",
+  "h1": "הנדסה. אנרגיה.קיימות.",
+  "h1Weight": "300",
+  "h1Size": "88.64px",
+  "backgrounds": [
+    "#101b14",
+    "#eff2ed",
+    "#17241b",
+    "#ffffff",
+    "#fafbf8",
+    "#2a7a2a",
+    "#58c850",
+    "#1f4fbf"
+  ],
+  "textColors": [
+    "#2f3d33",
+    "#c7d3ca",
+    "#101b14",
+    "#56655a",
+    "#fafbf8",
+    "#a9b8ad"
+  ],
+  "buttons": [
+    {
+      "text": "דלג לתוכן",
+      "bg": "#101b14",
+      "color": "#fafbf8",
+      "radius": "0px"
+    },
+    {
+      "text": "אישור הכל",
+      "bg": "#101b14",
+      "color": "#fafbf8",
+      "radius": "999px"
+    },
+    {
+      "text": "רק הכרחיות",
+      "bg": "#101b14",
+      "color": "#fafbf8",
+      "radius": "999px"
+    },
+    {
+      "text": "צור קשר",
+      "bg": "#101b14",
+      "color": "#fafbf8",
+      "radius": "999px"
+    },
+    {
+      "text": "דברו איתנו",
+      "bg": "#101b14",
+      "color": "#fafbf8",
+      "radius": "999px"
+    },
+    {
+      "text": "תרמי",
+      "bg": "#101b14",
+      "color": "#fafbf8",
+      "radius": "0px"
+    },
+    {
+      "text": "הקורס",
+      "bg": "#101b14",
+      "color": "#fafbf8",
+      "radius": "999px"
+    },
+    {
+      "text": "וואטסאפ עכשיו",
+      "bg": "#fafbf8",
+      "color": "#101b14",
+      "radius": "999px"
+    },
+    {
+      "text": "שליחה בוואטסאפ",
+      "bg": "#fafbf8",
+      "color": "#101b14",
+      "radius": "999px"
+    }
+  ],
+  "headings": [
+    "שלושה תחומים, משרד אחד",
+    "הנדסה",
+    "אנרגיה",
+    "קיימות",
+    "כל השירותים",
+    "רואים את הבניין לפני שהוא נבנה",
+    "למה PULSE",
+    "משולבים",
+    "מדויקים",
+    "בשטח",
+    "חדשניים",
+    "הצוות",
+    "הדרכות והרצאות",
+    "בואו נדבר"
+  ],
+  "nav": [
+    "הנדסה · אנרגיה · קיימות",
+    "הנדסה",
+    "קונסטרוקציה",
+    "פיקוח בנייה",
+    "הנדסת כשל ושיקום מבנים",
+    "איטום",
+    "אנרגיה",
+    "קיימות",
+    "ייעוץ תרמי",
+    "ייעוץ ודירוג אנרגטי",
+    "דוח סנוור",
+    "דוח הצללות",
+    "סימולציית רוחות",
+    "הדרכות",
+    "קורס מידול אנרגטי",
+    "הרצאות וימי עיון",
+    "IDF Reader",
+    "אודות",
+    "050-9432317",
+    "צור קשר",
+    "הנדסה",
+    "קונסטרוקציה",
+    "פיקוח בנייה",
+    "הנדסת כשל ושיקום מבנים",
+    "איטום"
+  ],
+  "features": {
+    "whatsapp": true,
+    "tel": true,
+    "mailto": true,
+    "forms": 1,
+    "inputs": 9,
+    "accessibility": true,
+    "english": false,
+    "video": 2,
+    "map": false,
+    "schema": [
+      "ProfessionalService"
+    ],
+    "cookie": true,
+    "images": 36,
+    "sections": 11,
+    "wordpress": false,
+    "elementor": false,
+    "woocommerce": false
+  },
+  "pageHeight": 9044,
+  "links": [
+    "https://www.pulse-eng.co.il/",
+    "https://www.pulse-eng.co.il/privacy/",
+    "https://www.pulse-eng.co.il/engineering/",
+    "https://www.pulse-eng.co.il/engineering/structure/",
+    "https://www.pulse-eng.co.il/engineering/supervision/",
+    "https://www.pulse-eng.co.il/engineering/failure/",
+    "https://www.pulse-eng.co.il/energy/",
+    "https://www.pulse-eng.co.il/sustainability/",
+    "https://www.pulse-eng.co.il/sustainability/thermal/",
+    "https://www.pulse-eng.co.il/sustainability/energy-rating/",
+    "https://www.pulse-eng.co.il/sustainability/glare/",
+    "https://www.pulse-eng.co.il/sustainability/shading/",
+    "https://www.pulse-eng.co.il/sustainability/wind/",
+    "https://www.pulse-eng.co.il/training/",
+    "https://www.pulse-eng.co.il/training/course/",
+    "https://www.pulse-eng.co.il/training/lectures/",
+    "https://www.pulse-eng.co.il/software/",
+    "https://www.pulse-eng.co.il/about/",
+    "https://www.pulse-eng.co.il/contact/",
+    "https://www.pulse-eng.co.il/energy/solar/",
+    "https://www.pulse-eng.co.il/accessibility/",
+    "https://www.pulse-eng.co.il/terms/"
+  ],
+  "loadMs": 1877
+}

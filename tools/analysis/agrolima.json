@@ -1,0 +1,180 @@
+{
+  "title": "Agro Lima – אגרו לימה",
+  "description": "",
+  "lang": "he-IL",
+  "dir": "rtl",
+  "generator": "Elementor 3.18.3; features: e_dom_optimization, e_optimized_assets_loading, e_optimized_css_loading, e_font_icon_svg, additional_custom_breakpoints, block_editor_assets_optimize, e_image_loading_optimization; settings: css_print_method-external, google_font-enabled, font_display-swap",
+  "fonts": [
+    "Assistant",
+    "Arial",
+    "Noto Sans Hebrew",
+    "-apple-system"
+  ],
+  "headingFont": "Assistant, sans-serif",
+  "h1": "למה הקרן רוצה אותך?",
+  "h1Weight": "600",
+  "h1Size": "40px",
+  "backgrounds": [
+    "#ffffff",
+    "#1c244b",
+    "#eef3f8",
+    "#020101",
+    "#f6f6f6",
+    "#faf9f9",
+    "#1b252f",
+    "#177fab"
+  ],
+  "textColors": [
+    "#7a7a7a",
+    "#636363",
+    "#1c244b",
+    "#fc7c44",
+    "#ffffff",
+    "#dbdbdb"
+  ],
+  "buttons": [
+    {
+      "text": "בִּיטּוּל אָנִימַצְיוֹת",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "הַסְתָּרַת תְּמוּנוֹת",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "מַדְרִיךְ קְרִיאָה",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "מסכת קריאה",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "הדגשת פוקוס",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "מבנה העמוד",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "קוֹרֵא מָסַךְ Vee",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "מצב קריאה",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "השתקת צלילים",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "סַמָּן גָּדוֹל כֵּהֶה",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "סַמָּן גָּדוֹל בָּהִיר",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    },
+    {
+      "text": "נִיגּוּדִיּוּת גְּבוֹהָה.",
+      "bg": "#eef3f8",
+      "color": "#636363",
+      "radius": "12px"
+    }
+  ],
+  "headings": [
+    "חברה ציבורית שלא לצרכי רווח - רשומה תחת מס’ רישום 590042529.",
+    "הקרן רוצה אותך!!!",
+    "קרן ל.י.מ.ע / LIMA",
+    "קרן ל.י.מ.ע (LIMA) קפוארה פוגשת לב פתוח",
+    "קרן ל.י.מ.ע / LIMA",
+    "עמותת צורימן - למען הנוער בגולן",
+    "גידולי הפיסטוק בדרום מתחילים לשאת פרי",
+    "המרכז לשילוב אנשים עם מוגבלות",
+    "מופת - חינוך למצוינות לימודית וחברתית כאורח חיים",
+    "כל הזכויות שמורות © 2024 - ל.י.מ.ע"
+  ],
+  "nav": [
+    "עמוד הבית",
+    "מי אנחנו",
+    "הצוות",
+    "מהלכים עכשויים",
+    "סיכונים לבטחון התזונאי",
+    "העשייה שלנו",
+    "כתבות וקישורים",
+    "פנו אלינו",
+    "למה הקרן רוצה אותך",
+    "עמוד הבית",
+    "מי אנחנו",
+    "הצוות",
+    "מהלכים עכשויים",
+    "סיכונים לבטחון התזונאי",
+    "העשייה שלנו",
+    "כתבות וקישורים",
+    "פנו אלינו",
+    "למה הקרן רוצה אותך",
+    "עמוד הבית",
+    "מי אנחנו",
+    "הצוות",
+    "מהלכים עכשויים",
+    "סיכונים לבטחון התזונאי",
+    "העשייה שלנו",
+    "כתבות וקישורים"
+  ],
+  "features": {
+    "whatsapp": true,
+    "tel": true,
+    "mailto": true,
+    "forms": 2,
+    "inputs": 3,
+    "accessibility": true,
+    "english": false,
+    "video": 1,
+    "map": false,
+    "schema": [],
+    "cookie": false,
+    "images": 11,
+    "sections": 3,
+    "wordpress": true,
+    "elementor": true,
+    "woocommerce": false
+  },
+  "pageHeight": 2647,
+  "links": [
+    "https://agrolima.co.il/",
+    "https://agrolima.co.il/%d7%9e%d7%99-%d7%90%d7%a0%d7%97%d7%a0%d7%95/",
+    "https://agrolima.co.il/%d7%94%d7%a6%d7%95%d7%95%d7%aa/",
+    "https://agrolima.co.il/%d7%9e%d7%94%d7%9c%d7%9b%d7%99%d7%9d-%d7%a2%d7%9b%d7%a9%d7%95%d7%99%d7%99%d7%9d/",
+    "https://agrolima.co.il/%d7%a1%d7%99%d7%9b%d7%95%d7%a0%d7%99%d7%9d-%d7%9c%d7%91%d7%98%d7%97%d7%95%d7%9f-%d7%94%d7%aa%d7%96%d7%95%d7%a0%d7%90%d7%99/",
+    "https://agrolima.co.il/%d7%94%d7%a2%d7%a9%d7%99%d7%99%d7%94-%d7%a9%d7%9c%d7%a0%d7%95/",
+    "https://agrolima.co.il/%d7%9b%d7%aa%d7%91%d7%95%d7%aa-%d7%95%d7%a7%d7%99%d7%a9%d7%95%d7%a8%d7%99%d7%9d/",
+    "https://agrolima.co.il/%d7%a4%d7%a0%d7%95-%d7%90%d7%9c%d7%99%d7%a0%d7%95/",
+    "https://agrolima.co.il/%d7%a9%d7%90%d7%9c%d7%95%d7%9f/",
+    "https://agrolima.co.il/%d7%94%d7%a6%d7%94%d7%a8%d7%aa-%d7%a0%d7%92%d7%99%d7%a9%d7%95%d7%aa/"
+  ],
+  "loadMs": 1297
+}
