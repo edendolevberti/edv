@@ -150,3 +150,11 @@
 .case-porat-law .case-hero h1::first-line { font-weight: 600; }
 .case-porat-law .note { border-top-width: 1px; }
 .case-porat-law .story-num { font-weight: 300; }
+.case-noa-law .case-kicker, .case-noa-law .c-kicker { color: #6B5A40; }
+.case-noa-law .case-hero { background: linear-gradient(180deg, #E4DCCD, var(--c-bg)); }
+.case-noa-law .case-story { background: var(--c-dark); color: #F1EBE0; }
+.case-noa-law .case-story h2 { color: #F1EBE0; }
+.case-noa-law .case-story p { color: #C9C2B4; }
+.case-noa-law .case-story .story-num { color: var(--c-accent-2); font-weight: 400; }
+.case-noa-law .type-sample { font-weight: 500; }
+.case-noa-law .note { border-top-color: var(--c-accent-2); }

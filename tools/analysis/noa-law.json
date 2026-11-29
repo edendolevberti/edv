@@ -1,0 +1,170 @@
+{
+  "title": "עו\"ד נועה אופנהיימר | עורכת דין מקרקעין, צוואות וירושות ביבנה",
+  "description": "עו\"ד נועה אופנהיימר, יבנה: ליווי משפטי אישי בעסקאות מקרקעין, צוואות וירושות, ייפוי כוח מתמשך, רישום זכויות ואפוטרופסות. ייעוץ ראשוני ללא התחייבות.",
+  "lang": "he",
+  "dir": "rtl",
+  "generator": "",
+  "fonts": [
+    "Assistant Variable",
+    "Frank Ruhl Libre"
+  ],
+  "headingFont": "\"Frank Ruhl Libre\", \"David Libre\", Georgia, serif",
+  "h1": "נעים להכיר,עו״ד נועה אופנהיימר",
+  "h1Weight": "500",
+  "h1Size": "68px",
+  "backgrounds": [
+    "#1f2839",
+    "#ffffff",
+    "#e9e1d3",
+    "#1b2d41",
+    "#ede7dc",
+    "#816f52",
+    "#6b5a40",
+    "#c2a878"
+  ],
+  "textColors": [
+    "#f1ebe0",
+    "#4a5468",
+    "#c9c2b4",
+    "#1b2d41",
+    "#1f2839",
+    "#c2a878"
+  ],
+  "buttons": [
+    {
+      "text": "דילוג לתוכן",
+      "bg": "#816f52",
+      "color": "#ffffff",
+      "radius": "4px"
+    },
+    {
+      "text": "לייעוץ ראשוני ללא התחייבות",
+      "bg": "#816f52",
+      "color": "#ffffff",
+      "radius": "4px"
+    },
+    {
+      "text": "לשיחת ייעוץ בנושא עסקאות מכר",
+      "bg": "#816f52",
+      "color": "#ffffff",
+      "radius": "4px"
+    },
+    {
+      "text": "אני צריך את עזרתך",
+      "bg": "#816f52",
+      "color": "#ffffff",
+      "radius": "4px"
+    },
+    {
+      "text": "לייעוץ ראשוני ללא התחייבות",
+      "bg": "#816f52",
+      "color": "#ffffff",
+      "radius": "4px"
+    },
+    {
+      "text": "שאלו את נועה",
+      "bg": "#816f52",
+      "color": "#ffffff",
+      "radius": "4px"
+    }
+  ],
+  "headings": [
+    "מקצועיות בלתי מתפשרת, יחס אישי",
+    "תחומי התמחות המשרד",
+    "ליווי משפטי בעסקאות מכרמכר קבלן ויד שנייה, מהרכישה ועד רישום הזכויות",
+    "צוואות וירושותצוואות, צוואות הדדיות, צווי ירושה וקיום צוואה",
+    "ייפוי כוח מתמשךמניסוח הרצון ועד ההפקדה אצל האפוטרופוס הכללי",
+    "הסדרת רישום זכויותטאבו, רמ״י, חברות משכנות ובתים משותפים",
+    "התחדשות עירוניתליווי דיירים ויזמים עד מסירת הדירות החדשות",
+    "אפוטרופסותבקשות למינוי אפוטרופוס בבית המשפט לענייני משפחה",
+    "השאירו פרטים לקבלת שיחה חוזרת",
+    "ערכים מנחים",
+    "למה לבחור בעו״ד נועה אופנהיימר?",
+    "מקצועיות ויסודיות",
+    "יחס אישי וליווי צמוד",
+    "חשיבה אסטרטגית ופתרונות יצירתיים",
+    "יושרה והוגנות",
+    "לקוחות ממליצים עלינו",
+    "מדריכים ומאמרים",
+    "מס רכישה: המדריך המלא לרוכשי דירות",
+    "צוואה הדדית: מעבר להורשה – יצירת ביטחון ושקט נפשי",
+    "ייפוי כוח מתמשך: המדריך המלא להבטחת עתידכם",
+    "שאלות נפוצות",
+    "התחייבות לשירות ברמה הגבוהה ביותר",
+    "יצירת קשר",
+    "ניווט",
+    "תפריט נגישות"
+  ],
+  "nav": [
+    "תחומי התמחות",
+    "אודות",
+    "מאמרים",
+    "כלים שימושיים",
+    "המלצות",
+    "שאלות נפוצות",
+    "052-8020082",
+    "דף הבית",
+    "תחומי התמחות",
+    "אודות",
+    "מאמרים",
+    "כלים שימושיים",
+    "המלצות",
+    "שאלות נפוצות",
+    "לייעוץ ראשוני ללא התחייבות",
+    "052-8020082",
+    "WhatsApp (נפתח בחלון חדש)",
+    "חיוג",
+    "WhatsApp (נפתח בחלון חדש)",
+    "השאירו פרטים"
+  ],
+  "features": {
+    "whatsapp": true,
+    "tel": true,
+    "mailto": true,
+    "forms": 1,
+    "inputs": 4,
+    "accessibility": true,
+    "english": false,
+    "video": 1,
+    "map": false,
+    "schema": [
+      "LegalService,LocalBusiness,Person,WebSite",
+      "FAQPage"
+    ],
+    "cookie": false,
+    "images": 5,
+    "sections": 8,
+    "wordpress": false,
+    "elementor": false,
+    "woocommerce": false
+  },
+  "pageHeight": 8952,
+  "links": [
+    "http://noa-law.co.il/",
+    "http://noa-law.co.il/about/",
+    "http://noa-law.co.il/articles/",
+    "http://noa-law.co.il/tools/",
+    "http://noa-law.co.il/services/real-estate/",
+    "http://noa-law.co.il/articles/buying-from-developer-part-1/",
+    "http://noa-law.co.il/articles/memorandum-of-understanding/",
+    "http://noa-law.co.il/articles/purchase-tax-guide/",
+    "http://noa-law.co.il/services/wills/",
+    "http://noa-law.co.il/articles/mutual-will/",
+    "http://noa-law.co.il/articles/protected-will/",
+    "http://noa-law.co.il/articles/inherited-apartment-tax/",
+    "http://noa-law.co.il/services/power-of-attorney/",
+    "http://noa-law.co.il/articles/continuing-power-of-attorney/",
+    "http://noa-law.co.il/articles/power-of-attorney-second-marriage/",
+    "http://noa-law.co.il/services/registration/",
+    "http://noa-law.co.il/articles/warning-note-apartment-sale/",
+    "http://noa-law.co.il/articles/israel-land-authority-leasehold/",
+    "http://noa-law.co.il/services/urban-renewal/",
+    "http://noa-law.co.il/articles/betterment-levy/",
+    "http://noa-law.co.il/articles/real-estate-appraisal/",
+    "http://noa-law.co.il/services/guardianship/",
+    "http://noa-law.co.il/privacy/",
+    "http://noa-law.co.il/accessibility/",
+    "http://noa-law.co.il/terms/"
+  ],
+  "loadMs": 2218
+}

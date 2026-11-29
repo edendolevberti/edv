@@ -1,7 +1,7 @@
 // Analyzes each live project site and writes tools/analysis/<slug>.json:
 // fonts, main colors, section headings, UI features (WhatsApp, forms, accessibility widget, languages…),
 // plus a full-page desktop screenshot (media/projects/<slug>-full.jpg) for the case-study page.
-// Usage: node tools/analyze.mjs [slug…]
+// Usage: node tools/analyze.mjs [slug…] [--url=<address to load instead>]
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -12,7 +12,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'tools', 'analysis');
 const MEDIA = path.join(ROOT, 'media', 'projects');
 const { projects } = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'projects.json'), 'utf8'));
-const only = process.argv.slice(2);
+const args = process.argv.slice(2);
+const urlArg = (args.find((a) => a.startsWith('--url=')) || '').slice(6); // e.g. --url=http://site (when HTTPS isn't ready yet)
+const only = args.filter((a) => !a.startsWith('--'));
 const chrome = [process.env.CHROME, 'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', '/usr/bin/google-chrome'].filter(Boolean).find((c) => fs.existsSync(c));
 fs.mkdirSync(OUT, { recursive: true });
 
@@ -57,7 +59,7 @@ function inspect() {
   };
 }
 
-const browser = await puppeteer.launch({ executablePath: chrome, headless: true, args: ['--hide-scrollbars', '--lang=he-IL'] });
+const browser = await puppeteer.launch({ executablePath: chrome, headless: true, args: ['--hide-scrollbars', '--lang=he-IL', ...(urlArg.startsWith('http:') ? ['--disable-features=HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,HttpsFirstModeV2ForTypicallySecureUsers'] : [])] });
 try {
   for (const p of projects) {
     if (only.length ? !only.includes(p.slug) : p.hidden) continue;
@@ -66,7 +68,7 @@ try {
     try {
       await page.setViewport({ width: 1440, height: 900 });
       const t0 = Date.now();
-      await page.goto(p.url, { waitUntil: 'networkidle2', timeout: 60000 });
+      await page.goto(urlArg || p.url, { waitUntil: 'networkidle2', timeout: 60000 });
       const loadMs = Date.now() - t0;
       // scroll through so lazy content and entrance animations render
       await page.evaluate(async () => { for (let y = 0; y < document.documentElement.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 180)); } window.scrollTo(0, 0); });

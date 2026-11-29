@@ -3,6 +3,7 @@
 // Usage:  node tools/screenshot.mjs            → only projects that don't have screenshots yet
 //         node tools/screenshot.mjs barbike    → (re)take only this project
 //         node tools/screenshot.mjs --all      → retake everything
+//         node tools/screenshot.mjs slug --url=http://…  → load another address (e.g. before HTTPS works)
 // Uses your installed Google Chrome or Microsoft Edge (set CHROME=<path> to override).
 import fs from 'node:fs';
 import path from 'node:path';
@@ -25,6 +26,7 @@ if (!chrome) { console.error('Chrome/Edge not found. Set CHROME=<path to browser
 const args = process.argv.slice(2);
 const all = args.includes('--all');
 const only = args.filter((a) => !a.startsWith('--'));
+const urlArg = (args.find((a) => a.startsWith('--url=')) || '').slice(6); // e.g. --url=http://site (when HTTPS isn't ready yet)
 fs.mkdirSync(OUT, { recursive: true });
 
 const VIEWS = {
@@ -44,7 +46,7 @@ const HIDE_OVERLAYS = () => {
   }
 };
 
-const browser = await puppeteer.launch({ executablePath: chrome, headless: true, args: ['--hide-scrollbars', '--lang=he-IL'] });
+const browser = await puppeteer.launch({ executablePath: chrome, headless: true, args: ['--hide-scrollbars', '--lang=he-IL', ...(urlArg.startsWith('http:') ? ['--disable-features=HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,HttpsFirstModeV2ForTypicallySecureUsers'] : [])] });
 try {
   for (const p of projects) {
     if (only.length ? !only.includes(p.slug) : p.hidden) continue;
@@ -56,7 +58,7 @@ try {
       try {
         await page.setViewport(viewport);
         if (viewport.isMobile) await page.setUserAgent(MOBILE_UA);
-        await page.goto(p.url, { waitUntil: 'networkidle2', timeout: 45000 });
+        await page.goto(urlArg || p.url, { waitUntil: 'networkidle2', timeout: 45000 });
         await new Promise((r) => setTimeout(r, 2500)); // let entrance animations finish
         await page.evaluate(HIDE_OVERLAYS);
         await page.screenshot({ path: file, type: 'png' });

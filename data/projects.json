@@ -73,18 +73,17 @@
     {
       "slug": "noa-law",
       "name": "Noa Law",
-      "subtitle": "עו״ד נועה אופנהיימר",
+      "subtitle": "עורכת דין מקרקעין, צוואות וירושות",
       "type": "website",
       "url": "https://noa-law.co.il/",
       "desktop": "projects/noa-law-desktop.png",
       "mobile": "projects/noa-law-mobile.png",
-      "description": "אתר תדמית לעו״ד נועה אופנהיימר שמציג את השירותים שלה בצורה מקצועית.",
+      "description": "אתר לעורכת דין מקרקעין, צוואות וירושות ביבנה — עמוד לכל תחום התמחות, מדריכים מקצועיים והמלצות לקוחות.",
       "tags": [
         "אתר תדמית",
-        "עורכי דין"
-      ],
-      "hidden": true,
-      "_note": "האתר noa-law.co.il לא עונה כרגע (הדומיין לא מוגדר). כשהוא חוזר לעבוד: מחקו את hidden והריצו node tools/screenshot.mjs noa-law"
+        "עורכי דין",
+        "מדריכים ו-SEO"
+      ]
     },
     {
       "slug": "porat-law",
