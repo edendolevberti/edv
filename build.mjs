@@ -128,7 +128,7 @@ function head({ title, description, canonical, jsonld = [], preload = '', noinde
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${esc(canonical)}">`}
-<meta name="theme-color" content="#121016">
+<meta name="theme-color" content="#C4FF3D"><meta name="msapplication-navbutton-color" content="#C4FF3D"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="manifest" href="/site.webmanifest">
 <meta property="og:type" content="website"><meta property="og:locale" content="he_IL"><meta property="og:site_name" content="${esc(B.name)} | ${esc(B.nameEn)}"><meta property="og:url" content="${esc(canonical)}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:image" content="${OG_URL}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="${esc(B.name)} — ${esc(B.role)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${OG_URL}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -240,7 +240,9 @@ async function pageHome() {
   for (const [i, p] of projects.entries()) {
     const typeName = TYPES.find((t) => t.id === p.type)?.name || '';
     const th = CASES[p.slug].theme;
-    cards.push(`<li class="work-card reveal${i === 0 ? ' is-wide' : ''}" data-type="${esc(p.type)}" style="--tint:${esc(th.mode === 'dark' ? th.bg : th.accent)}">
+    // card glow takes the project's color, but any green becomes the brand neon (one green on the whole site)
+    const tintOf = (hex) => { const [r, g, b] = hexToRgb(hex).map((v) => v / 255); const mx = Math.max(r, g, b), mn = Math.min(r, g, b); if (mx - mn < 0.12) return hex; const h = mx === g ? 60 * ((b - r) / (mx - mn) + 2) : mx === r ? 60 * (((g - b) / (mx - mn)) % 6) : 60 * ((r - g) / (mx - mn) + 4); const hue = (h + 360) % 360; return hue >= 65 && hue <= 165 ? 'rgb(196 255 61 / .32)' : hex; };
+    cards.push(`<li class="work-card reveal${i === 0 ? ' is-wide' : ''}" data-type="${esc(p.type)}" style="--tint:${esc(tintOf(th.mode === 'dark' ? th.bg : th.accent))}">
       <a class="work-link" href="/work/${p.slug}/">
         ${await mockup(p, { sizes: i === 0 ? '(min-width: 1100px) 1100px, 92vw' : '(min-width: 1100px) 540px, 92vw' })}
         <div class="work-info">
@@ -605,7 +607,7 @@ async function write(rel, html) {
 
 async function brandAssets() {
   // favicon: ink monogram on a yellow tile
-  const tile = (size, pad) => `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#FFD23F"/><svg x="${pad}" y="${pad}" width="${100 - pad * 2}" height="${100 - pad * 2}" viewBox="378 566 1176 799" fill="#121016">${LOGO_PATHS}</svg></svg>`;
+  const tile = (size, pad) => `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#C4FF3D"/><svg x="${pad}" y="${pad}" width="${100 - pad * 2}" height="${100 - pad * 2}" viewBox="378 566 1176 799" fill="#121016">${LOGO_PATHS}</svg></svg>`;
   await write('favicon.svg', tile(64, 16));
   await sharp(Buffer.from(tile(48, 16))).png().toFile(path.join(OUT, 'favicon-48.png'));
   await sharp(Buffer.from(tile(180, 18).replace('rx="22"', 'rx="0"'))).png().toFile(path.join(OUT, 'apple-touch-icon.png'));
@@ -651,6 +653,8 @@ async function main() {
 
   const today = new Date().toISOString().slice(0, 10);
   await write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['/', ...visible.map((p) => `/work/${p.slug}/`), '/accessibility/'].map((u) => `  <url><loc>${ORIGIN}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+  // web app manifest: neon browser/app bar when the site is installed or opened from the home screen
+  await write('site.webmanifest', JSON.stringify({ name: `${B.name} — ${B.role}`, short_name: B.name, lang: 'he', dir: 'rtl', start_url: '/', display: 'standalone', theme_color: '#C4FF3D', background_color: '#07080A', icons: [{ src: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }, { src: '/favicon.svg', sizes: 'any', type: 'image/svg+xml' }] }, null, 2));
   await write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
 
   let removed = 0;

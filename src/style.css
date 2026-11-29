@@ -9,13 +9,13 @@
   --text: #F3F6EF;
   --muted: #A9B0A6;
   --neon: #C4FF3D;
-  --neon-2: #9BE81A;
+  --neon-2: #C4FF3D;
   --neon-ink: #0A1000;
   --glow: 0 0 0 1px rgb(196 255 61 / .55), 0 0 22px rgb(196 255 61 / .45), 0 0 60px rgb(196 255 61 / .18);
   --glow-sm: 0 0 14px rgb(196 255 61 / .38);
   --glow-text: 0 0 18px rgb(196 255 61 / .6), 0 0 42px rgb(196 255 61 / .3);
   --violet: #B38CE5;
-  --wa: #25D366;
+  --wa: #C4FF3D;
   --ring: #C4FF3D;
   --r: 22px;
   --r-sm: 14px;
@@ -40,6 +40,13 @@ p { margin: 0; }
 ul, ol { margin: 0; padding: 0; list-style: none; }
 :focus-visible { outline: 3px solid var(--ring); outline-offset: 3px; border-radius: 8px; }
 ::selection { background: var(--neon); color: var(--neon-ink); }
+/* Neon scrollbar */
+@supports (-moz-appearance: none) { html { scrollbar-color: var(--neon) var(--bg); } }
+::-webkit-scrollbar { width: 12px; height: 12px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--neon); border-radius: 999px; border: 3px solid var(--bg); box-shadow: 0 0 10px rgb(196 255 61 / .8), inset 0 0 4px rgb(255 255 255 / .5); }
+::-webkit-scrollbar-thumb:hover { background: #D4FF6A; }
+::-webkit-scrollbar-corner { background: var(--bg); }
 .sr-only { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .container { width: min(1200px, 100% - 32px); margin-inline: auto; }
 .skip-link { position: fixed; z-index: 100; inset-inline-start: 12px; top: -60px; background: var(--neon); color: var(--neon-ink); font-weight: 800; padding: 10px 16px; border-radius: 10px; transition: top .2s; }
