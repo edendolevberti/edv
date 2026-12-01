@@ -98,6 +98,36 @@
         "אתר תדמית",
         "המרת גולשים"
       ]
+    },
+    {
+      "slug": "awaka",
+      "name": "Dani Awaka",
+      "subtitle": "מעבדת תיקוני סלולר, יבנה",
+      "type": "website",
+      "url": "https://awaka.vercel.app/",
+      "desktop": "projects/awaka-desktop.png",
+      "mobile": "projects/awaka-mobile.png",
+      "description": "אתר למעבדת תיקוני סלולר — בורר \"מה קרה לטלפון?\", עמוד לכל תיקון ולכל יצרן והצעת מחיר בוואטסאפ.",
+      "tags": [
+        "אתר תדמית",
+        "עסק מקומי",
+        "SEO מקומי"
+      ]
+    },
+    {
+      "slug": "avsguitar",
+      "name": "Avia Shorp",
+      "subtitle": "מורה לגיטרה, בית יהושוע",
+      "type": "website",
+      "url": "https://avsguitar.vercel.app/",
+      "desktop": "projects/avsguitar-desktop.png",
+      "mobile": "projects/avsguitar-mobile.png",
+      "description": "אתר למורה לגיטרה עם אקורדים ומיתרים שמנגנים בדפדפן, מסלולים לפי רמה ומחירים שקופים.",
+      "tags": [
+        "אתר תדמית",
+        "חינוך",
+        "סאונד אינטראקטיבי"
+      ]
     }
   ]
 }

@@ -1,0 +1,222 @@
+{
+  "title": "דני אווקה | מעבדת תיקוני סלולר ביבנה — מסכים, סוללות, נזקי מים ותיקוני לוח",
+  "description": "מעבדת תיקוני סלולר מקצועית ביבנה. דני אווקה מתקן את כל סוגי הטלפונים: אייפון, סמסונג, שיאומי ועוד — החלפת מסך וסוללה, שקע טעינה, נזקי מים ותיקוני לוח. מחירים נוחים, אבחון שקוף ואחריות.",
+  "lang": "he",
+  "dir": "rtl",
+  "generator": "",
+  "fonts": [
+    "Google Sans",
+    "Rubik"
+  ],
+  "headingFont": "Rubik, \"Google Sans\", system-ui, sans-serif",
+  "h1": "הטלפון נשבר? אצלנו הוא חוזר לחיים.",
+  "h1Weight": "700",
+  "h1Size": "89.6px",
+  "backgrounds": [
+    "#08132a",
+    "#0c1932",
+    "#06122a",
+    "#050c1c",
+    "#2ee6ff",
+    "#12213f",
+    "#f2f6fc",
+    "#9aa8c2"
+  ],
+  "textColors": [
+    "#9aa8c2",
+    "#f2f6fc",
+    "#d5deec",
+    "#2ee6ff",
+    "#ffc94d",
+    "#00141c"
+  ],
+  "buttons": [
+    {
+      "text": "דלג לתוכן הראשי",
+      "bg": "#2ee6ff",
+      "color": "#00141c",
+      "radius": "10px"
+    },
+    {
+      "text": "וואטסאפ",
+      "bg": "#2ee6ff",
+      "color": "#00141c",
+      "radius": "999px"
+    },
+    {
+      "text": "שלחו דגם וקבלו הצעת מחיר",
+      "bg": "#2ee6ff",
+      "color": "#00141c",
+      "radius": "999px"
+    },
+    {
+      "text": "03\n      \n      תיקון שקע טעינה\n      לא",
+      "bg": "#0c1932",
+      "color": "#f2f6fc",
+      "radius": "28px"
+    },
+    {
+      "text": "04\n      \n      טיפול בנזקי מים\n      נפ",
+      "bg": "#0c1932",
+      "color": "#f2f6fc",
+      "radius": "28px"
+    },
+    {
+      "text": "05\n      \n      תיקוני לוח ומיקרו-הלחמה\n",
+      "bg": "#0c1932",
+      "color": "#f2f6fc",
+      "radius": "28px"
+    },
+    {
+      "text": "06\n      \n      החלפת גב זכוכית\n      גב",
+      "bg": "#0c1932",
+      "color": "#f2f6fc",
+      "radius": "28px"
+    },
+    {
+      "text": "07\n      \n      תיקון מצלמה\n      תמונות",
+      "bg": "#0c1932",
+      "color": "#f2f6fc",
+      "radius": "28px"
+    },
+    {
+      "text": "08\n      \n      רמקול, מיקרופון ואוזנייה",
+      "bg": "#0c1932",
+      "color": "#f2f6fc",
+      "radius": "28px"
+    },
+    {
+      "text": "09\n      \n      שחזור מידע ותוכנה\n      ",
+      "bg": "#0c1932",
+      "color": "#f2f6fc",
+      "radius": "28px"
+    },
+    {
+      "text": "לא נטען",
+      "bg": "#f2f6fc",
+      "color": "#050c1c",
+      "radius": "18px"
+    },
+    {
+      "text": "מסך שחור, אבל הטלפון מצלצל",
+      "bg": "#0c1932",
+      "color": "#f2f6fc",
+      "radius": "18px"
+    }
+  ],
+  "headings": [
+    "קודם אבחון, אחר כך מחיר",
+    "שקיפות מלאה בחלקים",
+    "רוב התיקונים באותו יום",
+    "אחריות על כל תיקון",
+    "כל תקלה, כל דגם, מחיר הוגן",
+    "החלפת מסך",
+    "החלפת סוללה",
+    "תיקון שקע טעינה",
+    "טיפול בנזקי מים",
+    "תיקוני לוח ומיקרו-הלחמה",
+    "החלפת גב זכוכית",
+    "תיקון מצלמה",
+    "רמקול, מיקרופון ואוזנייה",
+    "שחזור מידע ותוכנה",
+    "מה קרה לטלפון?",
+    "לא נטען",
+    "מסך שחור, אבל הטלפון מצלצל",
+    "הסוללה נגמרת מהר",
+    "הגב או המסך מתרוממיםדחוף",
+    "נפל למיםדחוף",
+    "לא נדלק בכלל",
+    "לא שומעים אותי / אני לא שומע",
+    "המצלמה מטושטשת או רועדת",
+    "תקוע בלוגו",
+    "מההודעה הראשונה ועד שהטלפון חוזר אליכם",
+    "שולחים הודעה",
+    "אבחון במעבדה",
+    "תיקון מקצועי",
+    "בדיקת איכות ומסירה",
+    "הטלפון נשבר? אל תחכו שזה יחמיר.",
+    "מתקנים את כל היצרנים, לא רק אייפון",
+    "תיקון אייפון",
+    "תיקון סמסונג",
+    "תיקון שיאומי",
+    "תיקון גוגל פיקסל",
+    "תיקון יצרנים נוספים",
+    "לא כל מסך הוא אותו מסך",
+    "מקורי",
+    "OLED איכותי",
+    "LCD חסכוני"
+  ],
+  "nav": [
+    "תיקונים",
+    "מה קרה לטלפון?",
+    "יצרנים",
+    "מדריכים",
+    "על דני",
+    "צור קשר",
+    "052-741-9500",
+    "וואטסאפ",
+    "החלפת מסך",
+    "החלפת סוללה",
+    "תיקון שקע טעינה",
+    "טיפול בנזקי מים",
+    "תיקוני לוח ומיקרו-הלחמה",
+    "החלפת גב זכוכית",
+    "תיקון מצלמה",
+    "רמקול, מיקרופון ואוזנייה",
+    "שחזור מידע ותוכנה",
+    "תיקון אייפון",
+    "תיקון סמסונג",
+    "תיקון שיאומי",
+    "תיקון גוגל פיקסל",
+    "תיקון יצרנים נוספים",
+    "מדריכים וטיפים",
+    "חייגו",
+    "וואטסאפ"
+  ],
+  "features": {
+    "whatsapp": true,
+    "tel": true,
+    "mailto": false,
+    "forms": 1,
+    "inputs": 5,
+    "accessibility": true,
+    "english": false,
+    "video": 1,
+    "map": true,
+    "schema": [
+      "LocalBusiness",
+      "FAQPage"
+    ],
+    "cookie": false,
+    "images": 8,
+    "sections": 13,
+    "wordpress": false,
+    "elementor": false,
+    "woocommerce": false
+  },
+  "pageHeight": 13423,
+  "links": [
+    "https://awaka.vercel.app/",
+    "https://awaka.vercel.app/guides/",
+    "https://awaka.vercel.app/services/screen/",
+    "https://awaka.vercel.app/services/battery/",
+    "https://awaka.vercel.app/services/charging-port/",
+    "https://awaka.vercel.app/services/water-damage/",
+    "https://awaka.vercel.app/services/board-repair/",
+    "https://awaka.vercel.app/services/back-glass/",
+    "https://awaka.vercel.app/services/camera/",
+    "https://awaka.vercel.app/services/audio/",
+    "https://awaka.vercel.app/services/data-recovery/",
+    "https://awaka.vercel.app/brands/iphone/",
+    "https://awaka.vercel.app/brands/samsung/",
+    "https://awaka.vercel.app/brands/xiaomi/",
+    "https://awaka.vercel.app/brands/pixel/",
+    "https://awaka.vercel.app/brands/other/",
+    "https://awaka.vercel.app/img/cert-5fde6f20-1400.webp",
+    "https://awaka.vercel.app/guides/phone-water-damage-first-steps/",
+    "https://awaka.vercel.app/guides/screen-types-original-oled-lcd/",
+    "https://awaka.vercel.app/guides/battery-health-guide/",
+    "https://awaka.vercel.app/accessibility/"
+  ],
+  "loadMs": 1375
+}
