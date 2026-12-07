@@ -1,176 +1,133 @@
 {
-  "title": "פורת רחימי – משרד עורכי דין",
-  "description": "",
-  "lang": "he-IL",
+  "title": "פורת, רחימי - משרד עורכי דין | רמת גן",
+  "description": "משרד בוטיק המעניק ליווי משפטי לחברות ופרטיים, תוך מתן יחס אישי ומקצועי, בתחומי דיני חברות, שוק ההון, גופים מוסדיים, נדל\"ן, עסקאות מסחריות וליטיגציה מורכבת בערכאות משפטיות מגוונות.",
+  "lang": "he",
   "dir": "rtl",
   "generator": "",
   "fonts": [
-    "Assistant",
-    "Arial",
-    "Roboto",
-    "Noto Sans Hebrew",
-    "Heebo"
+    "Google Sans"
   ],
-  "headingFont": "Assistant, sans-serif",
-  "h1": "ברוכים הבאים לפורת, רחימי - משרד עורכי דין",
-  "h1Weight": "600",
-  "h1Size": "36px",
+  "headingFont": "\"Google Sans\", Assistant, Heebo, system-ui, -apple-system, \"Segoe UI\", Arial, sans-serif",
+  "h1": "ליווי משפטי אישי, בראייה עסקית רחבה",
+  "h1Weight": "500",
+  "h1Size": "89.6px",
   "backgrounds": [
-    "#061544",
+    "#0a1830",
     "#ffffff",
-    "#eef3f8",
-    "#f6f6f6",
-    "#052c49",
-    "#a38744",
-    "#577285",
-    "#aab4c0"
+    "#faf8f4",
+    "#102342",
+    "#060f20",
+    "#c2a15f",
+    "#85662a"
   ],
   "textColors": [
-    "#ffffff",
-    "#636363",
-    "#7a7a7a",
-    "#061544",
-    "#105675",
-    "#a38744"
+    "#bfc7d4",
+    "#2b3547",
+    "#4a5568",
+    "#0a1830",
+    "#f4f1ea",
+    "#ffffff"
   ],
   "buttons": [
     {
-      "text": "בִּיטּוּל אָנִימַצְיוֹת",
-      "bg": "#eef3f8",
-      "color": "#636363",
-      "radius": "12px"
+      "text": "דלג לתוכן",
+      "bg": "#c2a15f",
+      "color": "#0a1830",
+      "radius": "0px"
     },
     {
-      "text": "הַסְתָּרַת תְּמוּנוֹת",
-      "bg": "#eef3f8",
-      "color": "#636363",
-      "radius": "12px"
+      "text": "03-9444914",
+      "bg": "#c2a15f",
+      "color": "#0a1830",
+      "radius": "2px"
     },
     {
-      "text": "מַדְרִיךְ קְרִיאָה",
-      "bg": "#eef3f8",
-      "color": "#636363",
-      "radius": "12px"
+      "text": "לתיאום פגישת ייעוץ",
+      "bg": "#c2a15f",
+      "color": "#0a1830",
+      "radius": "2px"
     },
     {
-      "text": "מסכת קריאה",
-      "bg": "#eef3f8",
-      "color": "#636363",
-      "radius": "12px"
-    },
-    {
-      "text": "הדגשת פוקוס",
-      "bg": "#eef3f8",
-      "color": "#636363",
-      "radius": "12px"
-    },
-    {
-      "text": "מבנה העמוד",
-      "bg": "#eef3f8",
-      "color": "#636363",
-      "radius": "12px"
-    },
-    {
-      "text": "קוֹרֵא מָסַךְ Vee",
-      "bg": "#eef3f8",
-      "color": "#636363",
-      "radius": "12px"
-    },
-    {
-      "text": "מצב קריאה",
-      "bg": "#eef3f8",
-      "color": "#636363",
-      "radius": "12px"
-    },
-    {
-      "text": "השתקת צלילים",
-      "bg": "#eef3f8",
-      "color": "#636363",
-      "radius": "12px"
-    },
-    {
-      "text": "סַמָּן גָּדוֹל כֵּהֶה",
-      "bg": "#eef3f8",
-      "color": "#636363",
-      "radius": "12px"
-    },
-    {
-      "text": "סַמָּן גָּדוֹל בָּהִיר",
-      "bg": "#eef3f8",
-      "color": "#636363",
-      "radius": "12px"
-    },
-    {
-      "text": "נִיגּוּדִיּוּת גְּבוֹהָה.",
-      "bg": "#eef3f8",
-      "color": "#636363",
-      "radius": "12px"
+      "text": "חייגו למשרד",
+      "bg": "#c2a15f",
+      "color": "#0a1830",
+      "radius": "2px"
     }
   ],
   "headings": [
     "תחומי התמחות",
+    "ליטיגציה",
+    "תובענות ייצוגיות ותביעות נגזרות",
+    "גופים מוסדיים וקופות גמל",
+    "משפט תאגידי ומסחרי",
+    "גישור ויישוב סכסוכים",
+    "דיני עבודה",
     "על המשרד",
+    "יחס אישי",
+    "ראייה עסקית",
+    "ניסיון בינלאומי",
     "הצוות שלנו",
     "עו\"ד יוסי פורת",
     "עו\"ד אבירם רחימי",
-    "פורת, רחימי - משרד עורכי דין",
-    "רחוב תובל 40, מגדל ספיר, קומה 19, רמת גן",
-    "03-9444914",
-    "Office@porat-law.co.il​",
-    "נא מלאו את הפרטים ונחזור אליכם"
+    "מחלקת הגישור",
+    "גישורים אזרחיים",
+    "גישורי משפחה",
+    "צרו קשר",
+    "תפריט נגישות"
   ],
   "nav": [
-    "בית",
+    "PR\n  פורת רחימימשרד עורכי דין",
     "תחומי התמחות",
     "על המשרד",
-    "הצוות שלנו",
-    "עו\"ד יוסי פורת",
-    "עו\"ד אבירם רחימי",
-    "גישורים",
+    "הצוות",
+    "גישור",
     "גישורים אזרחיים",
     "גישורי משפחה",
     "צור קשר",
-    "מידע מקצועי",
-    "בית",
+    "English",
+    "03-9444914",
     "תחומי התמחות",
     "על המשרד",
-    "הצוות שלנו",
-    "עו\"ד יוסי פורת",
-    "עו\"ד אבירם רחימי",
-    "גישורים",
+    "הצוות",
+    "גישור",
     "גישורים אזרחיים",
     "גישורי משפחה",
     "צור קשר",
-    "מידע מקצועי"
+    "עו\"ד יוסי פורת",
+    "עו\"ד אבירם רחימי",
+    "גישורים אזרחיים",
+    "גישורי משפחה"
   ],
   "features": {
-    "whatsapp": true,
+    "whatsapp": false,
     "tel": true,
     "mailto": true,
-    "forms": 1,
-    "inputs": 5,
+    "forms": 0,
+    "inputs": 0,
     "accessibility": true,
     "english": true,
     "video": 1,
-    "map": false,
-    "schema": [],
+    "map": true,
+    "schema": [
+      "LegalService",
+      "WebSite"
+    ],
     "cookie": false,
-    "images": 6,
-    "sections": 14,
-    "wordpress": true,
-    "elementor": true,
+    "images": 4,
+    "sections": 7,
+    "wordpress": false,
+    "elementor": false,
     "woocommerce": false
   },
-  "pageHeight": 3879,
+  "pageHeight": 7646,
   "links": [
-    "https://porat-law.co.il/%D7%94%D7%A6%D7%94%D7%A8%D7%AA-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA/",
-    "https://porat-law.co.il/",
-    "https://porat-law.co.il/%d7%a2%d7%95%d7%93-%d7%99%d7%95%d7%a1%d7%99-%d7%a4%d7%95%d7%a8%d7%aa/",
-    "https://porat-law.co.il/%d7%a2%d7%95%d7%93-%d7%90%d7%91%d7%99%d7%a8%d7%9d-%d7%a8%d7%97%d7%99%d7%9e%d7%99/",
-    "https://porat-law.co.il/%d7%92%d7%99%d7%a9%d7%95%d7%a8%d7%99%d7%9d-%d7%90%d7%96%d7%a8%d7%97%d7%99%d7%99%d7%9d/",
-    "https://porat-law.co.il/%d7%92%d7%99%d7%a9%d7%95%d7%a8%d7%99-%d7%9e%d7%a9%d7%a4%d7%97%d7%94/",
-    "https://porat-law.co.il/category/%d7%9e%d7%99%d7%93%d7%a2-%d7%9e%d7%a7%d7%a6%d7%95%d7%a2%d7%99/",
-    "https://porat-law.co.il/en"
+    "https://porat-law.vercel.app/",
+    "https://porat-law.vercel.app/%D7%92%D7%99%D7%A9%D7%95%D7%A8%D7%99%D7%9D-%D7%90%D7%96%D7%A8%D7%97%D7%99%D7%99%D7%9D/",
+    "https://porat-law.vercel.app/%D7%92%D7%99%D7%A9%D7%95%D7%A8%D7%99-%D7%9E%D7%A9%D7%A4%D7%97%D7%94/",
+    "https://porat-law.vercel.app/en/",
+    "https://porat-law.vercel.app/%D7%A2%D7%95%D7%93-%D7%99%D7%95%D7%A1%D7%99-%D7%A4%D7%95%D7%A8%D7%AA/",
+    "https://porat-law.vercel.app/%D7%A2%D7%95%D7%93-%D7%90%D7%91%D7%99%D7%A8%D7%9D-%D7%A8%D7%97%D7%99%D7%9E%D7%99/",
+    "https://porat-law.vercel.app/%D7%94%D7%A6%D7%94%D7%A8%D7%AA-%D7%A0%D7%92%D7%99%D7%A9%D7%95%D7%AA/"
   ],
-  "loadMs": 1699
+  "loadMs": 1306
 }

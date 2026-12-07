@@ -88,15 +88,16 @@
     {
       "slug": "porat-law",
       "name": "Porat Law",
-      "subtitle": "משרד עורכי דין",
+      "subtitle": "משרד עורכי דין בוטיק, רמת גן",
       "type": "website",
-      "url": "https://porat-law.co.il/",
+      "url": "https://porat-law.vercel.app/",
       "desktop": "projects/porat-law-desktop.png",
       "mobile": "projects/porat-law-mobile.png",
-      "description": "אתר תדמית עם קריאה ברורה לפעולה ועיצוב מרשים שמשדר את האיכות של המשרד.",
+      "description": "עיצוב מחדש מאפס למשרד בוטיק במגדל ספיר — וידאו בהירו, נתונים, תחומי התמחות אינטראקטיביים ואתר דו־לשוני.",
       "tags": [
         "אתר תדמית",
-        "המרת גולשים"
+        "עיצוב מחדש",
+        "דו־לשוני"
       ]
     },
     {

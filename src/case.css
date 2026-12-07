@@ -146,10 +146,6 @@
 .case-agrolima .case-story h2 { color: #fff; }
 .case-agrolima .case-story p { color: #D6DAE8; }
 .case-agrolima .feat-list .ic, .case-agrolima .crumbs a:hover { color: #C2501D; }
-.case-porat-law .case-hero h1 { font-weight: 300; }
-.case-porat-law .case-hero h1::first-line { font-weight: 600; }
-.case-porat-law .note { border-top-width: 1px; }
-.case-porat-law .story-num { font-weight: 300; }
 .case-noa-law .case-kicker, .case-noa-law .c-kicker { color: #6B5A40; }
 .case-noa-law .case-hero { background: linear-gradient(180deg, #E4DCCD, var(--c-bg)); }
 .case-noa-law .case-story { background: var(--c-dark); color: #F1EBE0; }
@@ -178,3 +174,16 @@
 .case-avsguitar .case-story { background: #F7EFE2; }
 .case-avsguitar .story-num { color: #C9801A; }
 .case-avsguitar .feat-list .ic { color: #B86E00; }
+.case-porat-law .case-hero { background: linear-gradient(180deg, #102342 0%, var(--c-bg) 70%); }
+.case-porat-law .case-hero h1 { letter-spacing: -.02em; }
+.case-porat-law .case-kicker, .case-porat-law .c-kicker { letter-spacing: .12em; }
+.case-porat-law .case-kicker::before, .case-porat-law .c-kicker::before { content: ''; display: inline-block; width: 40px; height: 1px; background: var(--c-accent); vertical-align: middle; margin-inline-end: 12px; }
+.case-porat-law .case-story { background: #FAF8F4; color: #0A1830; border-color: #E8E2D6; }
+.case-porat-law .case-story h2 { color: #0A1830; }
+.case-porat-law .case-story p { color: #4A5568; }
+.case-porat-law .case-story .story-num { color: #85662A; font-weight: 400; }
+.case-porat-law .note { border-top-width: 1px; }
+.case-porat-law .ux-card { border-radius: 0; }
+.case-porat-law .ux-num { background: transparent; color: var(--c-accent); border: 1px solid var(--c-accent); }
+.case-porat-law .c-phone { border-radius: 22px; }
+.case-porat-law .c-phone img { border-radius: 16px; }
